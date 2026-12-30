@@ -1,0 +1,152 @@
+@charset "utf-8";
+/* CSS Document */
+body,ul,li,h1,h2,h3,h4,h5,h6,p,fieldset,label,legend{margin:0;padding:0}
+ul{list-style:none;}
+/*li{display:inline; float:left;} */
+img,fieldset{border:0;vertical:top;}
+label,legend{display:none;}
+
+
+/* 헤더 */
+#header{
+float:left;
+width:100%;
+height:100px;
+background:rgba(255,255,255,1);
+position:fixed;
+top:0;
+z-index:50;
+border-bottom:1px solid #474747;}
+	
+h1{float:left;}
+
+#header-menu{
+margin:0 auto;
+width:1400px;
+height:100px;
+background:rgba(255,255,255,0.5);}
+
+/*컨텐츠  */
+#wrap{width:100%;
+height:984px;
+margin-top:100px;}
+
+/* 섹션 1  레이아웃 */
+#section1{
+background:url(../img/notice_04.jpg) repeat-x;
+width:100%;
+height:auto;
+}
+
+#s_1{position:relative;
+	margin: 0 auto;
+	width:1300px;
+	height:133px;
+}
+
+.t1 {
+font: bold 15px Malgun Gothic;
+color:#434159;
+position:absolute;
+top:18px;
+}
+
+.t2 {
+font: 45px Malgun Gothic;
+color:#434159;
+position:absolute;
+top:40px;
+}
+
+/*
+/*제품보기 섹션 2
+#section2{
+background:url(../img/notice_05.jpg) repeat-x;
+width:100%;
+height:auto;  }
+
+#s_2{position:relative;
+	margin:0 auto;
+	width:1300px;
+	height:852px;
+}
+
+#page a{
+	margin: 0 auto;
+	font: bold 15px Malgun Gothic;
+	color:#232323;
+	text-decoration:none;
+}
+
+#page a:hover{
+	font:bold 15px Malgun Gothic ;color:#4ba0e9;text-decoration:underline;
+}
+
+.page_2{
+position:relative;
+top:40px;
+left:630px;
+}
+*/
+
+
+
+
+
+/*서비스 섹션 3*/
+#section2{
+background:#ffffff;
+width:100%;
+height:auto; 
+}
+
+.s2{position:relative;
+	margin: 0 auto;
+	width:1400px;
+	height:580px;
+}
+
+.s2 ul{
+margin:0 auto;
+position:absolute;
+top:60px;
+left:85px;
+
+}
+
+
+.s2 ul li{
+float:left;
+display:inline;
+margin-right:50px;
+}
+
+
+
+
+
+
+/*   푸터   */
+#footer{
+position:absolute;
+width:100%;
+height:145px;
+background:#252525;}
+
+#infoot{
+margin:0 auto;
+width:1400px;
+height:45px;
+margin-top:40px;
+text-align:center;}
+
+.foot_txt{
+margin:0 auto;
+width:1400px;
+height:144px;
+font:bold 12px Malgun Gothic;
+color:#FFF;
+position:relative;}
+
+.foot_txt1{
+line-height:30px; }

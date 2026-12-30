@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+
+# 원본 작업 파일
+*.psd
+*.ai
+
+# 비밀번호·설정 파일
+.env
+.env.*
+config.php
+*.sql

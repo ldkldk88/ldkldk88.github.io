@@ -1,0 +1,41 @@
+@charset "utf-8";
+/* CSS Document */
+html, body, ul, li
+{
+	padding: 0;
+	margin: 0;
+}
+
+ul{list-style:none;}
+
+
+
+/*#visual{width:100%; height:auto; position:absolute }*/
+.touch_bullet{position:absolute; top:80%;left:70%; margin-left:-27px;}
+.touch_bullet li{float:left;}
+.touch_left_btn{position:absolute;top:50%; left:20px;margin-top:-25px;}
+.touch_right_btn{position:absolute;top:50%; right:20px;margin-top:-25px;}
+
+.touch_bullet img{width:70%;}
+
+
+
+/* Swipe 2 required styles */
+
+.swipe {
+  overflow: hidden;
+  visibility: hidden;
+  position: relative;
+}
+.swipe-wrap {
+  overflow: hidden;
+  position: relative;
+}
+.swipe-wrap > li {
+  float:left;
+  width:100%;
+  position: relative;
+}
+
+/* END required styles */
+#mySwipe img{width:100%; max-width:100%;}

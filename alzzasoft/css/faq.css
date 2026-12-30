@@ -1,0 +1,163 @@
+@charset "utf-8";
+/* CSS Document */
+body,ul,li,h1,h2,h3,h4,h5,h6,p,fieldset,label,legend{margin:0;padding:0}
+ul{list-style:none;}
+/*li{display:inline; float:left;} */
+img,fieldset{border:0;vertical:top;}
+label,legend{display:none;}
+
+
+/* 헤더 */
+#header{
+float:left;
+width:100%;
+height:100px;
+background:rgba(255,255,255,1);
+position:fixed;
+top:0;
+z-index:50;
+border-bottom:1px solid #474747;}
+	
+h1{float:left;}
+
+#header-menu{
+margin:0 auto;
+width:1400px;
+height:100px;
+background:rgba(255,255,255,0.5);}
+
+
+/*컨텐츠  */
+#wrap{width:100%;
+height:984px;
+margin-top:100px;}
+
+
+/* 섹션 1  레이아웃 */
+#section1{
+background:url(../img/notice_04.jpg) repeat-x;
+width:100%;
+height:auto;
+}
+
+#s_1{position:relative;
+	margin: 0 auto;
+	
+	width:1300px;
+	height:133px;
+}
+
+.t1 {
+font: bold 15px Malgun Gothic;
+color:#434159;
+position:absolute;
+top:18px;
+}
+
+.t2 {
+font: 45px Malgun Gothic;
+color:#434159;
+position:absolute;
+top:40px;
+}
+
+
+/*제품보기 섹션 2*/
+#section2{
+background:url(../img/notice_05.jpg) repeat-x;
+width:100%;
+height:auto;  }
+
+#s_2{position:relative;
+	margin:0 auto;
+	width:1300px;
+	height:852px;
+}
+
+#page a{
+	margin: 0 auto;
+	font: bold 15px Malgun Gothic;
+	color:#232323;
+	text-decoration:none;
+}
+
+#page a:hover{
+	font:bold 15px Malgun Gothic ;color:#4ba0e9;text-decoration:underline;
+}
+
+.page_2{
+position:relative;
+top:40px;
+left:630px;
+}
+
+
+/* nav menu styles */
+
+#w { display: block; width: 1000px; margin: 0 auto; padding-top: 80px; }
+
+#nav { 
+  display: block; 
+  width: 1000px; 
+  margin: 0 auto; 
+}
+
+#nav li {
+font:dotum, Arial, sans-serif;	}
+
+#nav li a { 
+  display: block; 
+  padding: 30px 80px;
+  font: bold 17px Malgun Gothic;
+  color: #fff;
+  text-decoration: none;
+  border-bottom: 1px solid #212121;
+  background-color: rgba(54,54,54,0.6);
+}
+
+#nav li a:hover, #nav li a.open { 
+  color: #e9e9e9;
+  border-bottom-color: #fff;
+  background-color: #4c4c4c;
+}
+
+#nav li ul { display: none; background: #363636; }
+
+#nav li ul li a { 
+  display: block; 
+  background: none;
+  padding: 40px 90px;
+  font: bold 17px Malgun Gothic;
+  text-decoration: none;
+  font-weight: none;
+  color: #e3e7f1;
+  }
+  
+#nav li ul li a:hover {
+  background: #4c4c4c;
+}
+
+/*   푸터   */
+#footer{
+position:absolute;
+width:100%;
+height:145px;
+background:#252525;}
+
+#infoot{
+margin:0 auto;
+width:1400px;
+height:45px;
+margin-top:40px;
+text-align:center;}
+
+.foot_txt{
+margin:0 auto;
+width:1400px;
+height:144px;
+font:bold 12px Malgun Gothic;
+color:#FFF;
+position:relative;}
+
+.foot_txt1{
+line-height:30px; }
