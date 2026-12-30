@@ -6,39 +6,33 @@ ul{list-style:none;}
 img,fieldset{border:0;vertical:top;}
 label,legend{display:none;}
 
-
+html{ scroll-behavior:smooth; }
 
 /* 헤더 */
 #header{
-float:left;
-width:100%;
-height:84px;
-background:#ffffff;
-position:fixed;
-top:0;
-z-index:50;
-
+	box-sizing:border-box;
+	display:flex;
+	align-items:center;
+	justify-content:space-between;
+	width:100%;
+	height:84px;
+	/* 원본 여백(왼쪽 180px, 오른쪽 234px)을 화면 폭에 비례해 줄임 */
+	padding-left:calc(max(0px, (100% - 1920px) / 2) + clamp(16px, 9.375%, 180px));
+	padding-right:calc(max(0px, (100% - 1920px) / 2) + clamp(16px, 12.1875%, 234px));
+	background:#ffffff;
+	position:fixed;
+	top:0;
+	z-index:50;
 }
-	
-h1{float:left;
-margin:30px 0 0 180px;}
+#header img{ display:block; max-width:100%; height:auto; }
+#header h1{ width:367px; max-width:55%; }
+#head_link{ width:133px; max-width:30%; }
 
-#head_link{
-float:right;
-margin:24px 234px 0 0;
+/* 본문 이미지: 화면 폭에 맞춰 줄이고 큰 화면에서는 가운데 정렬 */
+#wrap{ position:relative; margin-top:84px; }
+.box img{ display:block; max-width:100%; height:auto; margin:0 auto; }
 
+@media (max-width:768px){
+	#header{ height:56px; }
+	#wrap{ margin-top:56px; }
 }
-
-
-
-#wrap{position:relative; margin-top:84px;}
-
-#box1{width:100%; height:714px;  position:relative; }
-#box2{width:100%; height:733px; position:relative; }
-#box3{width:100%; height:732px; position:relative; }
-#box4{width:100%; height:752px;position:relative; }
-#box5{width:100%; height:1264px; position:relative; }
-#box6{width:100%; height:805px; position:relative; }
-#box7{width:100%; height:152px; position:relative; }
-
-

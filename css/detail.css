@@ -1,0 +1,17 @@
+@charset "utf-8";
+/* 프로젝트 상세 페이지 공용 스타일 (이미지로 구성된 페이지) */
+
+html{ scroll-behavior:smooth; }
+body{ margin:0; background:#ffffff; }
+
+/* 화면보다 큰 이미지는 폭에 맞춰 줄이고, 큰 화면에서는 원본 크기로 가운데 정렬 */
+.box img{ display:block; max-width:100%; height:auto; margin:0 auto; }
+
+/* 상단으로 가기 버튼 */
+#quick_menu{ position:fixed; right:24px; bottom:24px; z-index:49; }
+#quick_menu img{ display:block; }
+
+@media (max-width:768px){
+	#quick_menu{ right:12px; bottom:12px; }
+	#quick_menu img{ width:40px; height:auto; }
+}

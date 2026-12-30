@@ -1,11 +1,9 @@
 @charset "utf-8";
-/* CSS Document */
+/* 상단으로 가기 버튼 */
+#quick_menu{ position:fixed; right:24px; bottom:24px; z-index:49; }
+#quick_menu img{ display:block; }
 
-/*퀵 메뉴*/
-#quick_menu{
-	z-index:49;
-	width:52px; height:524px;
-	text-align:center;
-	position:absolute;
-	top:550px; left:1600px;
+@media (max-width:768px){
+	#quick_menu{ right:12px; bottom:12px; }
+	#quick_menu img{ width:40px; height:auto; }
 }
